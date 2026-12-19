@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚀 Project Name
+# 🚀 Alumni-Mini-Project-LNCT
 
 <img src="assets/demo.gif" alt="Project demo" width="700"/>
 
