@@ -18,7 +18,6 @@
 - [Project Structure](#-project-structure)
 - [Roadmap](#-roadmap)
 - [Contributing](#-contributing)
-- [License](#-license)
 - [Contact](#-contact)
 
 ---
@@ -114,25 +113,20 @@ See the [open issues](https://github.com/KrrishJatav/Alumni-Mini-Project-LNCT-/i
 
 ## 🤝 Contributing
 
-Contributions are what make open source great. Any contribution is **appreciated**!
 
 1. Fork the project
-2. Create your branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m "Add AmazingFeature"`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
+2. Create your branch 
+3. Commit your changes 
+4. Push to the branch 
 5. Open a Pull Request
 
 ---
-
-## 📄 License
-
-Distributed under the MIT License. See [`LICENSE`](LICENSE) for more information.
 
 ---
 
 ## 📬 Contact
 
-**Your Name** – [@your_twitter](https://twitter.com/your_twitter) – your.email@example.com
+**Your Name** – @KrrishJatav
 
 Project Link: https://github.com/KrrishJatav/Alumni-Mini-Project-LNCT-/issues(https://github.com/KrrishJatav/Alumni-Mini-Project-LNCT-)
 
