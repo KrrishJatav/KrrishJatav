@@ -63,26 +63,16 @@ Explain your project in 2–3 sentences:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git clone https://github.com/KrrishJatav/Alumni-Mini-Project-LNCT-.git
 
 # 2. Move into the project folder
-cd YOUR_REPO
+cd project file
 
 # 3. Install dependencies
 npm install        # or: pip install -r requirements.txt
 
 # 4. Run the project
 npm start          # or: python main.py
-```
-
----
-
-## 🎯 Usage
-
-Show a quick example of how to use your project:
-
-```bash
-your-command --option value
 ```
 
 ## 📂 Project Structure
